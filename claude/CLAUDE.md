@@ -11,5 +11,5 @@
 - Short PR descriptions and commit messages: what changed and the non-obvious why. No boilerplate headings.
 - Keep commits logical; during review, add commits rather than amending. Rebase onto current main before merge.
 - Stack PRs that depend on each other and land them in order.
-- Review every PR (a fresh reviewer over the whole branch) before asking to merge. I merge unless I say otherwise.
+- Review every PR (a fresh reviewer over the whole branch) before asking to merge.
 - Never pipe test output through tail/head in an && chain; it hides failures.
