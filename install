@@ -233,7 +233,7 @@ Usage: ./install [-f|--force] [command]
   check              Verify the manifest points at things that exist
   starship           Install the starship prompt
   private            Install private assets (themes, fonts)
-  bootstrap          Install system packages (Homebrew on macOS, apt on Linux)
+  bootstrap          Install system packages (apt where available, otherwise Homebrew)
   update-submodules  Update submodules to upstream HEAD
   help               Show this help
 EOF

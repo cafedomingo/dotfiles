@@ -27,7 +27,7 @@ else
 fi
 
 echo "Installing packages from Brewfile..."
-"$BREW_CMD" bundle --file="$SCRIPT_DIR/Brewfile"
+"$BREW_CMD" bundle --file="$SCRIPT_DIR/../Brewfile"
 "$BREW_CMD" cleanup
 
 echo "Installing gh extensions..."
