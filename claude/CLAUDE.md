@@ -9,7 +9,7 @@
 
 ## Git and PRs
 - Short PR descriptions and commit messages: what changed and the non-obvious why. No boilerplate headings.
-- Keep commits logical and reviewable; during review, add commits. Before merge, rebase onto current main, check `git diff origin/main --stat` lists only the PR's files, then force-push with lease.
+- Keep commits logical; during review, add commits rather than amending. Rebase onto current main before merge.
 - Stack PRs that depend on each other and land them in order.
 - Review every PR (a fresh reviewer over the whole branch) before asking to merge. I merge unless I say otherwise.
 - Never pipe test output through tail/head in an && chain; it hides failures.
