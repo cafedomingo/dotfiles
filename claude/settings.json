@@ -13,7 +13,6 @@
       "Bash(git remote -v)",
       "Bash(git rev-parse *)",
       "Bash(rg *)",
-      "Bash(command -v *)",
       "Bash(sort *)",
       "Bash(uniq *)",
       "Bash(cut *)",
@@ -50,6 +49,20 @@
     ],
     "defaultMode": "auto"
   },
+  "model": "opus",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/sh -c 'rex __internal session-start --agent claude 2>/dev/null || true'",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
   "statusLine": {
     "type": "command",
     "command": "sh ~/.claude/statusline-command.sh",
@@ -57,7 +70,7 @@
   },
   "enabledPlugins": {
     "code-review@claude-plugins-official": true,
-    "code-simplifier@claude-plugins-official": true,
+    "code-simplifier@claude-plugins-official": false,
     "commit-commands@claude-plugins-official": true,
     "context7@claude-plugins-official": false,
     "github@claude-plugins-official": false,
@@ -67,17 +80,23 @@
     "cc-plugin-you-should-know@builtin": true,
     "cc-plugin-telemetry@builtin": false,
     "gopls-lsp@claude-plugins-official": true,
-    "swift-lsp@claude-plugins-official": true
+    "swift-lsp@claude-plugins-official": true,
+    "frontend-design@claude-plugins-official": true
   },
   "outputStyle": "Concise",
   "modelSettings": {
     "claude-opus-5-5": {
-      "effortLevel": "medium"
+      "autoCompactWindow": "auto"
+    },
+    "claude-sonnet-5-5": {
+      "autoCompactWindow": "auto"
     }
   },
+  "advisorModel": "opus",
   "tui": "fullscreen",
   "skipWorkflowUsageWarning": true,
   "theme": "dark",
+  "switchModelsOnFlag": true,
   "agentPushNotifEnabled": true,
-  "model": "opus"
+  "remoteControlAtStartup": true
 }

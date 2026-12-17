@@ -50,6 +50,9 @@
 
 shell-integration-features = cursor,sudo,title,ssh-env,path
 
+# Scrollback (bytes per surface, default 10MB)
+scrollback-limit = 100000000
+
 # Clipboard
 clipboard-trim-trailing-spaces = true
 
